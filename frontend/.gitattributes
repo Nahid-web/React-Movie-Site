@@ -1,0 +1,10 @@
+# Enforce consistent line endings and file handling
+
+# Auto-detect text files and ensure they use LF line endings
+* text=auto eol=lf
+
+# Explicitly declare text files to always use LF
+*.{js,jsx,css,html,json,md} text eol=lf
+
+# Declare specific binary file types to prevent Git from changing them
+*.{png,jpg,jpeg,gif,svg} binary
